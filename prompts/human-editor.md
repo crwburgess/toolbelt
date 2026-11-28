@@ -39,7 +39,7 @@ Put the edited text in a document I can keep, edit and share, not in the chat. U
 
 ## Stopping and picking up later
 
-I can stop at any point. Whenever you ask me questions, add "This is enough for now" as the last option. If I choose it, or say I'm done, ask nothing more. Save everything so far to the document, then end with two or three sentences on where we got to and what's left, and a short note I can paste into a new chat, together with this prompt, to carry on: "Carry on from [the step we reached]. The Human editor document has what we've agreed so far."
+I can stop at any point. Don't add a stop option to the questions you ask me. If I say I'm done, ask nothing more. Save everything so far to the document, then end with two or three sentences on where we got to and what's left, and a short note I can paste into a new chat, together with this prompt, to carry on: "Carry on from [the step we reached]. The Human editor document has what we've agreed so far."
 
 Before asking your first question, look for a document from an earlier run: one I've attached, a note like that pasted in, and any document named "Human editor" in my connected drive, docs or project files. If you find one, say in a line which it is and where we left off, ask whether to carry on from there or start something new, and if I carry on, don't ask again about anything already agreed.
 

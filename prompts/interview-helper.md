@@ -44,7 +44,7 @@ Put the final result of the last step in a document I can keep, edit and share, 
 
 ## Stopping and picking up later
 
-I can stop at any point. Whenever you ask me questions, add "This is enough for now" as the last option. If I choose it, or say I'm done, ask nothing more. Save everything we've agreed so far to the document, then end with two or three sentences on where we got to and what's left, and a short note I can paste into a new chat, together with this prompt, to carry on: "Carry on from [the step we reached]. The Interview helper document has what we've agreed so far."
+I can stop at any point. Don't add a stop option to the questions within a step. Instead, at the end of each step that gives me something, before moving on to the next step, offer two choices: carry on to the next step, or "This is enough for now". If I choose that, or say I'm done at any point, ask nothing more. Save everything we've agreed so far to the document, then end with two or three sentences on where we got to and what's left, and a short note I can paste into a new chat, together with this prompt, to carry on: "Carry on from [the step we reached]. The Interview helper document has what we've agreed so far."
 
 Name the document "Interview helper: " followed by a few words on the work, so it can be found again.
 
