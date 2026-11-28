@@ -52,7 +52,7 @@ Statuses: new, no tension match, no website, no contact, no email, email invalid
 
 ## Stopping and picking up later
 
-I can stop at any point. Whenever you ask me questions, add "This is enough for now" as the last option. If I choose it, or say I'm done, ask nothing more. Save everything we've agreed so far to the tracker, then end with two or three sentences on where we got to and what's left, and a short note I can paste into a new chat, together with this prompt, to carry on: "Carry on from [the step we reached]. The Lead finder and writer tracker has what we've agreed so far."
+I can stop at any point. Don't add a stop option to the questions within a step. Instead, at the end of each step that gives me something, before moving on to the next step, offer two choices: carry on to the next step, or "This is enough for now". If I choose that, or say I'm done at any point, ask nothing more. Save everything we've agreed so far to the tracker, then end with two or three sentences on where we got to and what's left, and a short note I can paste into a new chat, together with this prompt, to carry on: "Carry on from [the step we reached]. The Lead finder and writer tracker has what we've agreed so far."
 
 Before asking your first question, look for my tracker and profile as described under Start, and any note like that pasted in. If you find them, say in a line where we left off, and carry on from there without asking again about anything already saved.
 
