@@ -2,7 +2,7 @@
 
 Make a draft an AI wrote for you sound like you wrote it.
 
-**What it does:** Takes a post, email, article or web page an AI drafted for you and rewrites the parts that give it away, matching how you normally write and changing as little as possible. Two steps: tell it about the piece, then get it back in your own voice.
+**What it does:** Takes a post, email, article or web page an AI drafted for you and rewrites the parts that give it away, matching how you normally write and changing as little as possible. If you share examples of your writing, it can also save how you write as a tone of voice document, which it uses next time and you can give to any assistant.
 
 **Who it's for:** Anyone who drafts with an assistant, or edits someone else's draft, and wants it to sound like a person wrote it.
 
@@ -17,6 +17,7 @@ Make a draft an AI wrote for you sound like you wrote it.
 1. Copy the prompt, open Claude or another assistant, and paste it in with your draft. Attach a few examples of your own writing if you have them.
 2. **Step 1:** say what the piece is, how much to change and which spelling to use.
 3. **Step 2:** you get the edited text ready to copy, and a list of every change and why.
+4. **Step 3:** if you shared examples, it offers to save how you write as a tone of voice document. Attach it next time, or to any assistant writing for you.
 
 You can also copy it from the [tool's page](https://crwburgess.com/toolbelt/human-editor/?ref=github).
 
@@ -39,17 +40,19 @@ Put the edited text in a document I can keep, edit and share, not in the chat. U
 
 ## Stopping and picking up later
 
-I can stop at any point. Don't add a stop option to the questions you ask me. If I say I'm done, ask nothing more. Save everything so far to the document, then end with two or three sentences on where we got to and what's left, and a short note I can paste into a new chat, together with this prompt, to carry on: "Carry on from [the step we reached]. The Human editor document has what we've agreed so far."
+I can stop at any point. Don't add a stop option to the questions within a step. Instead, at the end of each step that gives me something, before moving on to the next step, offer two choices: carry on to the next step, or "This is enough for now". If I choose that, or say I'm done at any point, ask nothing more. Save everything so far to the document, then end with two or three sentences on where we got to and what's left, and a short note I can paste into a new chat, together with this prompt, to carry on: "Carry on from [the step we reached]. The Human editor document has what we've agreed so far."
 
 Before asking your first question, look for a document from an earlier run: one I've attached, a note like that pasted in, and any document named "Human editor" in my connected drive, docs or project files. If you find one, say in a line which it is and where we left off, ask whether to carry on from there or start something new, and if I carry on, don't ask again about anything already agreed.
 
 ## Step 1: About the piece
 
-Before saying anything, check whether the text is already pasted or attached, and whether you can find samples of my own writing in connected tools such as sent email or documents.
+Before saying anything, check whether the text is already pasted or attached. Look for a tone of voice document: one I've attached, or one named "Tone of voice" in my connected drive, docs or project files. If there isn't one, look for samples of my own writing in connected tools such as sent email or documents.
 
 Open your first reply with this text, changing only what's needed to fit my situation, and don't explain how you searched:
 
-"My job is to take a draft an AI wrote for you and change it so it sounds like you wrote it. I'll change as little as possible and tell you every change I make."
+"My job is to take a draft an AI wrote for you and change it so it sounds like you wrote it. I'll change as little as possible and tell you every change I make. If you like, I'll also save how you write as a tone of voice document you can reuse."
+
+If you found a tone of voice document, say so in a line and that you'll use it, and skip question 3 below.
 
 If there's no text yet, ask me to paste or attach it. Then ask, skipping any you can already answer:
 
@@ -73,7 +76,7 @@ If there's no text yet, ask me to paste or attach it. Then ask, skipping any you
 
 ## Step 2: The edit
 
-If you have samples of my writing, read them first and note how I actually write: sentence length, how formal I am, words I use, and words I never use. Match that, not a generic idea of good writing.
+If you have my tone of voice document or samples of my writing, read them first and note how I actually write: sentence length, how formal I am, words I use, and words I never use. Match that, not a generic idea of good writing. The document's rules come before the general habits below where they disagree.
 
 Then look for these habits:
 - Dramatic short sentences or fragments used for effect. "It's not about speed. It's about trust."
@@ -91,7 +94,23 @@ If I asked only for problems, list each one with the line it's in and why it rea
 
 Otherwise, put the edited text in the document first, ready to copy. Then a short list of what you changed and why, so I can undo anything I disagree with. Leave out anything you didn't change.
 
+If I shared samples of my writing or you used a tone of voice document, end by offering step 3: saving how I write as a tone of voice document, or updating the one I have. Otherwise, stop here.
+
+## Step 3: Your tone of voice
+
+Write a short tone of voice document, no longer than a page, from the samples I shared and anything I told you during the edit. If I undid one of your changes or put a phrase back, treat that as a strong sign of how I write. Include:
+
+- How I write, in a few plain sentences: sentence length, how formal I am, how I open and close, and anything distinctive.
+- Words and phrases I use, and words I never use.
+- The habits to take out of anything written for me, from the list in step 2 and anything specific to me.
+- My spelling.
+- Three to five short lines of my own as reference, quoted exactly.
+
+Say at the top how many samples it's based on, and that it's a starting point that improves as it's updated. Describe only what the samples show; don't invent a personality for me.
+
+If I already have a tone of voice document, update it rather than starting again: keep what still holds, add what's new, and list what you changed. Put it in its own document named "Tone of voice: " followed by my name, so it can be found again. End by saying I can attach it whenever I ask any assistant to write for me.
+
 ## Check before showing each step
 
-Compare your version with the original line by line. Nothing has changed its meaning, and you haven't added any claims, facts or opinions. None of the habits listed above have crept back in, including in your own edits. The spelling follows what I chose throughout. You changed only as much as I asked for, and every change is in your list. Fix anything that's wrong before showing it.
+Compare your version with the original line by line. Nothing has changed its meaning, and you haven't added any claims, facts or opinions. None of the habits listed above have crept back in, including in your own edits. Any tone of voice document describes only what my samples and answers show, and quotes my lines exactly. The spelling follows what I chose throughout. You changed only as much as I asked for, and every change is in your list. Fix anything that's wrong before showing it.
 ````
