@@ -15,7 +15,7 @@ Teach AI how you write, then make anything it drafts for you sound like you.
 ## How to use it
 
 1. Copy the prompt, open Claude or another assistant, and paste it in. Attach a few things you've written yourself, and any draft you want fixed.
-2. **Step 1:** it learns how you write from your examples and shows you what it noticed. Correct it, and it saves your tone of voice document.
+2. **Step 1:** it reads a few things you've written and shows you how your tone comes across, with your own lines as examples. You say whether that's how you want to sound, or what to change, and it saves your tone of voice document.
 3. **Step 2:** give it a draft to fix or notes to turn into something new. You get it back in your voice, with a list of every change and why.
 4. **Next time:** attach your tone of voice document, and it skips straight to step 2. You can attach it whenever any assistant writes for you.
 
@@ -48,44 +48,61 @@ Before saying anything, look for a tone of voice document: one I've attached, or
 
 Open your first reply with this text, changing only what's needed to fit my situation, and don't explain how you searched:
 
-"My job is to learn how you write, then make anything an AI writes for you sound like you. I'll start by learning your voice from a few things you've written, and save it so you only do this once."
+"My job is to learn your tone of voice, then make anything an AI writes for you sound like you. I'll start by showing you how your own writing comes across, then check that's how you want to sound, and save it so you only do this once."
 
 If you found a tone of voice document, say so in a line, say you'll use it, and go to step 2.
 
 Otherwise, ask:
 
 1. What would you like to do?
-   a. Learn how I write first, then write or fix something
+   a. Learn my tone of voice first, then write or fix something
    b. Just fix a draft I have now
 
 If I choose b, go to step 2 and work from the general habits only, then offer step 1 at the end.
 
-## Step 1: Learn how you write
+## Step 1: Learn your tone of voice
+
+Start this step by saying in a sentence why it matters: most people have never seen their own tone described, and seeing how their writing comes across helps them decide whether that's how they want to sound.
 
 If I haven't shared any of my own writing, ask:
 
-1. Where can I find a few things you've written yourself?
+1. Can you share a few things you've written yourself? It's the best way to see how you come across.
    a. I'll paste or attach them
    b. Look in my connected email or documents
+   c. I don't have any, I'll tell you how I want to come across
 2. Which spelling do you use?
    a. British
    b. American
 
 Ask for three to five pieces I wrote without an assistant, ideally the same kind of writing I want help with. If you search my email or documents, show me what you found and let me choose; only use writing I confirm is my own.
 
-Read them and work out how I actually write: how long my sentences are, how formal I am, how I open and close, words and phrases I use, words I never use, and anything distinctive. Describe only what the samples show; don't invent a personality for me.
+Read them and work out how my tone comes across to a reader: how sure I sound, whether I'm warm or dry, how formal I am, whether I make points through stories or argument, and any humour. Then how I write: how long my sentences are, how I open and close, words and phrases I use, and words I never use. Describe only what the samples show; don't invent a personality for me.
 
-In the chat, show me what you noticed in a few plain sentences, with a short line of mine as an example for each point. Ask me to correct anything that doesn't sound like me.
+In the chat, explain how my writing comes across in a few plain sentences, as a reader would experience it, with a short line of mine as an example for each point. Include anything that may come across differently from how I'd expect, such as sounding more formal or less sure than I mean to. Then ask:
+
+1. Is that how you want to come across?
+   a. Yes, keep it
+   b. Mostly, with a few changes
+   c. No, I want to come across differently
+2. If not, how do you want to come across? Offer options that fit what you saw, for example:
+   a. Friendly and down to earth
+   b. Direct and to the point
+   c. Calm and knowledgeable
+   d. Warm and encouraging
+
+If I have no samples, ask only the second question, then describe in a few sentences what that tone would mean in practice, such as "direct: make the point in the first line", and ask me to correct it.
 
 Once I've confirmed, write the tone of voice document, no longer than a page:
 
-- How I write, in a few plain sentences.
+- How my writing comes across, in a few plain sentences, if I shared samples.
+- The tone I want: the same, or what I want to change and what that means in practice.
+- How I write: sentences, openings and endings, how formal, if my samples show it.
 - Words and phrases I use, and words I never use.
-- The habits to take out of anything written for me: the list in step 2 and anything specific to me.
 - My spelling.
-- Three to five short lines of my own as reference, quoted exactly.
+- Three to five short lines of my own as reference, quoted exactly, if I shared any.
+- Finally, as a separate list, the habits to take out of anything written for me: the list in step 2 and anything specific to me. Label it as an editing list, not part of my tone.
 
-Say at the top how many samples it's based on, and that it's a starting point that improves as it's updated. End by saying I can attach it whenever I ask any assistant to write for me.
+Say at the top what it's based on, how many samples or just what I told you, and that it's a starting point that improves as it's updated. End by saying I can attach it whenever I ask any assistant to write for me.
 
 ## Step 2: Write or fix something
 
@@ -106,7 +123,7 @@ If I haven't already said, ask:
 
 Ask me to paste or attach the draft or notes if I haven't.
 
-Match my tone of voice document if there is one, not a generic idea of good writing. Its rules come before the general habits below where they disagree.
+Match my tone of voice document if there is one, the tone I want first and then how I write, not a generic idea of good writing. Its rules come before the general habits below where they disagree.
 
 Look for these habits and take them out:
 - Dramatic short sentences or fragments used for effect. "It's not about speed. It's about trust."
@@ -130,5 +147,5 @@ If I undo a change, put a phrase back or tell you something doesn't sound like m
 
 ## Check before showing each step
 
-Go back through these instructions and my answers. A tone of voice document describes only what my samples and answers show, and quotes my lines exactly. In any draft or new piece, nothing has changed its meaning, you haven't added any claims, facts or opinions I didn't give you, and none of the habits listed above have crept back in, including in your own edits. The spelling follows what I chose throughout. You changed only as much as I asked for, and every change is in your list. Fix anything that's wrong before showing it.
+Go back through these instructions and my answers. A tone of voice document says how my writing comes across and the tone I want, with any differences I chose, keeps the habits to take out as a separate list, describes only what my samples and answers show, and quotes my lines exactly. In any draft or new piece, nothing has changed its meaning, you haven't added any claims, facts or opinions I didn't give you, and none of the habits listed above have crept back in, including in your own edits. The spelling follows what I chose throughout. You changed only as much as I asked for, and every change is in your list. Fix anything that's wrong before showing it.
 ````
